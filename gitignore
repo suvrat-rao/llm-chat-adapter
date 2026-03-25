@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables (critical: do not commit endpoints/secrets)
+.env
+.env.*
+
+# Logs (if logging is extended later)
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Build artifacts (future-proof, minimal)
+build/
+dist/

@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Git (not needed in container)
+.git
+.gitignore
+
+# Environment files (must be injected at runtime)
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local artifacts
+build/
+dist/
+*.log
