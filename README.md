@@ -3,8 +3,11 @@
 Lightweight, production-ready API that converts a stateless remote LLM into an OpenAI-compatible chat system.
 
 ## Run
-export REMOTE_LLM_ENDPOINT=http://<host>:<port>/generate
+
+```bash
+export REMOTE_LLM_ENDPOINT=http://your-host:your-port/generate
 docker compose up --build
+```
 
 ## Endpoint
 POST /v1/chat/completions
